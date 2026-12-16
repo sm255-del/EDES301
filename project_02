@@ -1,6 +1,0 @@
-project_02/
-  README.md
-  schematic.pdf
-  docs/        ← mechanical block diagram, top/bottom layer screenshots
-  hardware/    ← .kicad_pro, .kicad_sch, .kicad_pcb, .kicad_sym, .pretty/
-    MFG/       ← gerbers + drill files
