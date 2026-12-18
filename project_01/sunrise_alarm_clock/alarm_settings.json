@@ -1,0 +1,8 @@
+{
+  "wake_enabled": true,
+  "wake_time": "22:37",
+  "med_enabled": false,
+  "med_time": "18:53",
+  "sunrise_minutes": 1,
+  "lights_on_minutes": 10
+}

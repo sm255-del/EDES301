@@ -1,0 +1,5 @@
+#!/bin/bash
+
+cd /var/lib/cloud9/EDES301/project_01/sunrise_alarm_clock/LED_strip || exit 1
+
+./opc-server --config config.json
