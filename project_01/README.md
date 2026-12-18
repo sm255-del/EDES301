@@ -1,4 +1,4 @@
-# Morning Routine Lamp
+# Morning Routine Sunrise Lamp
 
 All the code to run this program is in the folder `sunrise_alarm_clock`, plus `3buttons.py` and `led.py` in this folder. The code should be downloaded to `/var/lib/cloud9/EDES301/project_01/` on the PocketBeagle and run from Cloud9. If you put it somewhere else, change the folder path in run_alarm.sh and in the crontab line. All the hardware and wiring can be found on the Hackster.io page: [Morning Routine Lamp](https://www.hackster.io/YOUR-HACKSTER-LINK)
 
