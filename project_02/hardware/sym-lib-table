@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "combo_lock") (type "KiCad") (uri "${KIPRJMOD}/combo_lock.kicad_sym") (options "") (descr ""))
+	(lib (name "project_2") (type "KiCad") (uri "${KIPRJMOD}/project_2.kicad_sym") (options "") (descr ""))
+)
